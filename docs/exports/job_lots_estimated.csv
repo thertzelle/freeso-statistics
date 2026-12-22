@@ -1,0 +1,22 @@
+venue,lot_group,levels,estimated_xp,workers
+Nightclub,1,0 1 2,98933,9447
+Nightclub,2,3 4 5 6,94551,376
+Nightclub,3,7 8 9 10,138897,137
+Restaurant,1,0,117736,15063
+Restaurant,2,1,177769,8417
+Restaurant,3,2,147736,4114
+Restaurant,4,3 4,231666,2166
+Restaurant,5,5 6,176533,1037
+Restaurant,6,7 8,137203,552
+Restaurant,7,9 10,247738,346
+Robot Factory,1,0,68194,10001
+Robot Factory,2,1,69551,4048
+Robot Factory,3,2,42743,1273
+Robot Factory,4,3,31885,604
+Robot Factory,5,4,24249,358
+Robot Factory,6,5,20091,211
+Robot Factory,7,6,18084,160
+Robot Factory,8,7,16742,128
+Robot Factory,9,8,16154,102
+Robot Factory,10,9,14962,87
+Robot Factory,11,10,12512,61
